@@ -1,4 +1,4 @@
-# WHACK (Wellington Hackerspace) Health and Safety Policy
+# WHACK (Wellington Hackerspace) Health and Safety Policy - DRAFT
 
 ## Introduction
 

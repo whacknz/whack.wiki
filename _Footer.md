@@ -1,0 +1,1 @@
+WHACK (Wellington Hackerspace) 2024
